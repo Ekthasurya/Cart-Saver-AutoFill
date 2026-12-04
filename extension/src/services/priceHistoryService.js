@@ -1,5 +1,5 @@
 
-const API_URL = "http://localhost:5000/api/price-history";
+const API_URL = "https://cart-saver-autofill.onrender.com/api/price-history";
 
 // Get authentication token
 const getToken = async () => {

@@ -1,7 +1,7 @@
 
 import axios from "axios";
 
-const API_URL = "http://localhost:5000/api/coupons";
+const API_URL = "https://cart-saver-autofill.onrender.com/api/coupons";
 
 // Get authentication token
 const getToken = () => {

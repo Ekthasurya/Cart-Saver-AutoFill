@@ -1,5 +1,5 @@
 
-const API_URL = "http://localhost:5000/api/coupons";
+const API_URL = "https://cart-saver-autofill.onrender.com/api/coupons";
 
 const getToken = async () => {
   const result = await chrome.storage.local.get("authToken");

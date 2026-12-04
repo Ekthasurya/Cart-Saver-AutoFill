@@ -1,5 +1,5 @@
 
-const API_URL = "http://localhost:5000/api/notifications";
+const API_URL = "https://cart-saver-autofill.onrender.com/api/notifications";
 
 // Get authentication token
 const getToken = async () => {
